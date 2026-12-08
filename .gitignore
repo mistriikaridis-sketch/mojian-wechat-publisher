@@ -1,0 +1,10 @@
+*.zip
+wechat-covers/
+node_modules/
+.DS_Store
+*.tmp
+*.bak
+*~
+draft/
+drafts/
+*-draft*.md
